@@ -1,4 +1,3 @@
-import java.io.PrintStream;
 import java.util.Scanner;
 
 public class Main {
@@ -31,10 +30,10 @@ public class Main {
 
         Scanner scanner = new Scanner(System.in);
         System.out.println("Enter your name: ");
-        String vName = scanner.nextLine();
-        System.out.println("Enter yuur age: ");
-        int vAge = Integer.parseInt(scanner.nextLine());
+        scanner.nextLine();
+        System.out.println("Enter yuor age: ");
+        scanner.nextLine();
         System.out.println("Are you student?: ");
-        String vIsStudent = scanner.nextLine();
+        scanner.nextLine();
     }
 }
