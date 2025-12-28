@@ -1,7 +1,9 @@
-public class Human {
-    private String name;
-    private int age;
-    private boolean isStudent;
+package models;
+
+public abstract class Human {
+    protected String name;
+    protected int age;
+    protected boolean isStudent;
 
     public Human(String name, int age, boolean isStudent){
         this.name = name;
@@ -10,6 +12,12 @@ public class Human {
     }
 
     public Human() {}
+
+    public void sayHello() {
+        System.out.println("Hello");
+    }
+
+
 
     public String getName() { return name; }
     public void setName(String name) { this.name = name; }
@@ -20,13 +28,8 @@ public class Human {
     public boolean getIsStudent() {return isStudent; }
     public void setIsStudent(boolean isStudent) { this.isStudent = isStudent; }
 
-    public void sayHello(){
-        System.out.println("Hello everyone!");
-    }
 
-    public String performDailyTask() {
-        return "I just live";
-    }
+    public abstract String performDailyTask();
 
 
 }
